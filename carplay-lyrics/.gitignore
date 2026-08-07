@@ -1,0 +1,13 @@
+# Xcode
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+.build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# If you fill in real Spotify credentials directly in AppConfig.swift,
+# consider keeping that out of git instead and injecting it at build time.
